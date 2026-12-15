@@ -4,13 +4,13 @@
 [![IBM AI Product Manager](https://img.shields.io/badge/IBM%20AI%20Product%20Manager-Certified-054ADA?style=flat&logo=ibm&logoColor=white)](https://www.credly.com/badges/abb7596f-3978-48e2-8b19-f344f5a8e9e4/public_url)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/systemslibrarian)
 
-
 ## ⭐ Featured Projects
 
 | Project | Why it stands out |
 |---|---|
 | ❄️ **[SNOW2](https://github.com/systemslibrarian/snow2)** **[Live Demo](https://systemslibrarian.github.io/snow2/)** | A modern Rust reimplementation inspired by Matthew Kwan's classic SNOW tool, hiding authenticated encrypted payloads inside ordinary-looking text using whitespace steganography. Uses XChaCha20-Poly1305, Argon2id + HKDF, hardened extraction bounds, secure-memory handling, and optional post-quantum support. |
-| 🔐 [ShannonPad] [Browser Edition](https://shannonpad.app)| A cross-platform educational one-time-pad system focused on the engineering problem OTPs usually omit: keeping pad material single-use across crashes, stale copies, restores, two-party state, authentication, and delivery. Uses OTP encryption with one-time Wegman–Carter authentication. |
+| 🔐 [ShannonPad] [Browser Edition](https://shannonpad.app) | A cross-platform educational one-time-pad system focused on the engineering problem OTPs usually omit: keeping pad material single-use across crashes, stale copies, restores, two-party state, authentication, and delivery. Uses OTP encryption with one-time Wegman–Carter authentication. |
+| 🛡️ **[Frodo Vault](https://github.com/systemslibrarian/crypto-lab-frodo-vault)** **[Live Demo](https://systemslibrarian.github.io/crypto-lab-frodo-vault/)** | A browser-based post-quantum cryptography lab running real `liboqs` WebAssembly (`eFrodoKEM` and `ML-KEM-768`) to measure—in bytes and milliseconds—the exact cost of plain, unstructured LWE over polynomial rings. Eight exhibits combine toy LWE math, IND-CCA2 tamper tests, live benchmarks, and a hybrid KDF combiner with public-dither quantization, E8 decoding, reference conformance checks, and sourced standards tracking. |
 | 👻 **[Ghost Ink](https://github.com/systemslibrarian/Ghost-Ink)** **[Live Demo](https://systemslibrarian.github.io/Ghost-Ink/)** | An offline-capable browser security lab for hidden and deceptive content across text, Unicode, source code, CSS, clipboard, images, and AI-facing views. Thirteen interactive demonstrations pair hiding techniques with inspection, cleaning, survivability testing, and optional AES-256-GCM payload protection. |
 
 ---
